@@ -1,0 +1,73 @@
+ .homeContainer {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.headerContent {
+  flex: 1;
+}
+
+.welcomeTitle {
+  font-size: 32px;
+  font-weight: 700;
+  color: #f01ca9ff;
+  margin: 0 0 8px 0;
+}
+
+.welcomeSubtitle {
+  font-size: 18px;
+  color: #6c757d;
+  margin: 0;
+}
+
+.mainContent {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+  font-size: 18px;
+  color: #6c757d;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+
+@media (min-width: 468px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .headerContent {
+    text-align: center;
+  }
+  
+  .welcomeTitle {
+    font-size: 24px;
+  }
+  
+  .welcomeSubtitle {
+    font-size: 16px;
+  }
+} 
+
+
+
+

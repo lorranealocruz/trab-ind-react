@@ -1,0 +1,81 @@
+.loginContainer {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f01ca9ff 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.loginCard {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 380px;
+}
+
+.loginHeader {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 6px 0;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #f01ca9ff;
+  margin: 0;
+}
+
+.loginForm {
+  margin-bottom: 20px;
+}
+
+.loginFooter {
+  text-align: center;
+  border-top: 1px solid #e1e5e9;
+  padding-top: 20px;
+}
+
+.loginFooter p {
+  margin: 0;
+  color: #f01ca9ff;
+}
+
+.loginFooter a {
+  color: #f01ca9ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.loginFooter a:hover {
+  text-decoration: underline;
+}
+
+@media (min-width: 468px) {
+  .loginCard {
+    padding: 40px 32px;
+    max-width: 420px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .loginFooter {
+    padding-top: 24px;
+  }
+}
+
+
